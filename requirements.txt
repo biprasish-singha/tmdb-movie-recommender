@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+scipy
+requests
+scikit-learn
+matplotlib
+seaborn
+wordcloud

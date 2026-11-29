@@ -1,0 +1,11 @@
+__pycache__
+.py[cod]
+venv
+.venv
+.env
+.ipynb_checkpoints
+.streamlitsecrets.toml
+.log
+.DS_Store
+Thumbs.db
+tmdb_movies_raw.csv
