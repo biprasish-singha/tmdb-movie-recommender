@@ -1,4 +1,4 @@
-\# 🎬 TMDB Movie Recommender
+# 🎬 TMDB Movie Recommender
 
 
 
@@ -6,19 +6,19 @@ A content-based movie recommendation system that recommends similar movies based
 
 
 
-The project uses movie metadata collected from \*\*The Movie Database (TMDB)\*\*, applies data cleaning and feature engineering, and builds a TF-IDF-based recommendation model. The model is deployed using Streamlit, allowing users to select a movie and discover five similar movies.
+The project uses movie metadata collected from **The Movie Database (TMDB)**, applies data cleaning and feature engineering, and builds a TF-IDF-based recommendation model. The model is deployed using Streamlit, allowing users to select a movie and discover five similar movies.
 
 
 
-\## 🚀 Live Demo
+## 🚀 Live Demo
 
 
 
-\*\*Streamlit App:\*\* \[Add your deployed Streamlit URL here]
+**Streamlit App:** [https://tmdb-movie-recommender-2.streamlit.app/]
 
 
 
-\## 📌 Project Overview
+## 📌 Project Overview
 
 
 
@@ -34,27 +34,27 @@ The project covers the complete machine learning workflow:
 
 
 
-\- Data collection using the TMDB API
+- Data collection using the TMDB API
 
-\- Data cleaning and preprocessing
+- Data cleaning and preprocessing
 
-\- Exploratory data analysis
+- Exploratory data analysis
 
-\- Feature engineering
+- Feature engineering
 
-\- TF-IDF vectorization
+- TF-IDF vectorization
 
-\- Model development and evaluation
+- Model development and evaluation
 
-\- Recommendation ranking
+- Recommendation ranking
 
-\- Streamlit application development
+- Streamlit application development
 
-\- Deployment using Streamlit Community Cloud
+- Deployment using Streamlit Community Cloud
 
 
 
-\## 📊 Dataset
+## 📊 Dataset
 
 
 
@@ -62,17 +62,17 @@ Movie information was collected from TMDB for the following languages:
 
 
 
-\- English
+- English
 
-\- Hindi
+- Hindi
 
-\- Telugu
+- Telugu
 
-\- Tamil
+- Tamil
 
-\- Malayalam
+- Malayalam
 
-\- Kannada
+- Kannada
 
 
 
@@ -84,25 +84,25 @@ The collected features include:
 
 
 
-\- Movie ID
+- Movie ID
 
-\- Movie title
+- Movie title
 
-\- Overview
+- Overview
 
-\- Genres
+- Genres
 
-\- Keywords
+- Keywords
 
-\- Release date
+- Release date
 
-\- Popularity
+- Popularity
 
-\- Runtime
+- Runtime
 
-\- Cast
+- Cast
 
-\- Crew
+- Crew
 
 
 
@@ -110,7 +110,7 @@ Only movies with a released status are included in the collected dataset.
 
 
 
-\## 🧠 Recommendation Approach
+## 🧠 Recommendation Approach
 
 
 
@@ -126,7 +126,7 @@ The final recommendation score combines content similarity with numerical featur
 
 
 
-\### Selected Model
+### Selected Model
 
 
 
@@ -156,33 +156,33 @@ The final model was selected based on the overall balance of these evaluation me
 
 
 
-\## 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 
 
-\- Python
+- Python
 
-\- Pandas
+- Pandas
 
-\- NumPy
+- NumPy
 
-\- Scikit-learn
+- Scikit-learn
 
-\- SciPy
+- SciPy
 
-\- Matplotlib
+- Matplotlib
 
-\- Seaborn
+- Seaborn
 
-\- Requests
+- Requests
 
-\- Streamlit
+- Streamlit
 
-\- TMDB API
+- TMDB API
 
 
 
-\## 📂 Project Structure
+## 📂 Project Structure
 
 
 
@@ -192,7 +192,7 @@ Movie Recommender/
 
 │
 
-├── .ipynb\_checkpoints/
+├── .ipynb_checkpoints/
 
 ├── .streamlit/
 
@@ -212,26 +212,26 @@ Movie Recommender/
 
 ├── app.py
 
-├── data\_fetching.ipynb
+├── data_fetching.ipynb
 
-├── movie\_recommender.ipynb
+├── movie_recommender.ipynb
 
-├── movies\_data.pkl
+├── movies_data.pkl
 
 ├── readme.md
 
 ├── requirements.txt
 
-├── tfidf\_matrix.pkl
+├── tfidf_matrix.pkl
 
-├── tmdb\_movies\_raw.csv
+├── tmdb_movies_raw.csv
 
 └── .gitignore
 ```
 
 
 
-\### Important Files
+### Important Files
 
 
 
@@ -241,15 +241,15 @@ Movie Recommender/
 
 | `app.py` | Streamlit application for movie recommendations |
 
-| `data\\\_fetching.ipynb` | Notebook used to collect movie data from TMDB |
+| `data_fetching.ipynb` | Notebook used to collect movie data from TMDB |
 
-| `movie\\\_recommender.ipynb` | Data preprocessing, feature engineering, model development and evaluation |
+| `movie_recommender.ipynb` | Data preprocessing, feature engineering, model development and evaluation |
 
-| `movies\\\_data.pkl` | Processed movie metadata used by the application |
+| `movies_data.pkl` | Processed movie metadata used by the application |
 
-| `tfidf\\\_matrix.pkl` | TF-IDF matrix used to calculate content similarity |
+| `tfidf_matrix.pkl` | TF-IDF matrix used to calculate content similarity |
 
-| `tmdb\\\_movies\\\_raw.csv` | Raw movie dataset collected from TMDB |
+| `tmdb_movies_raw.csv` | Raw movie dataset collected from TMDB |
 
 | `requirements.txt` | Python dependencies required to run the application |
 
@@ -261,17 +261,17 @@ Movie Recommender/
 
 
 
-\## ⚙️ Run the Application Locally
+## ⚙️ Run the Application Locally
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
 ```bash
 
-git clone https://github.com/YOUR\\\_USERNAME/tmdb-movie-recommender.git
+git clone https://github.com/YOUR_USERNAME/tmdb-movie-recommender.git
 
 cd tmdb-movie-recommender
 
@@ -279,7 +279,7 @@ cd tmdb-movie-recommender
 
 
 
-\### 2. Create a virtual environment
+### 2. Create a virtual environment
 
 
 
@@ -295,19 +295,19 @@ Activate the environment.
 
 
 
-\*\*Windows:\*\*
+**Windows:**
 
 
 
 ```bash
 
-venv\\\\Scripts\\\\activate
+venvScriptsactivate
 
 ```
 
 
 
-\*\*macOS / Linux:\*\*
+**macOS / Linux:**
 
 
 
@@ -319,7 +319,7 @@ source venv/bin/activate
 
 
 
-\### 3. Install dependencies
+### 3. Install dependencies
 
 
 
@@ -331,7 +331,7 @@ pip install -r requirements.txt
 
 
 
-\### 4. Configure the TMDB API key
+### 4. Configure the TMDB API key
 
 
 
@@ -349,7 +349,7 @@ Add your TMDB API key:
 
 ```toml
 
-TMDB\\\_API\\\_KEY = "YOUR\\\_TMDB\\\_API\\\_KEY"
+TMDB_API_KEY = "YOUR_TMDB_API_KEY"
 
 ```
 
@@ -363,7 +363,7 @@ Do not commit `secrets.toml` to GitHub.
 
 
 
-\### 5. Run the application
+### 5. Run the application
 
 
 
@@ -379,7 +379,7 @@ The application will open in your browser.
 
 
 
-\## ☁️ Deployment
+## ☁️ Deployment
 
 
 
@@ -391,11 +391,11 @@ Deployment instructions are available in the project documentation or through th
 
 
 
-\## 📸 Screenshots
+## 📸 Screenshots
 
 
 
-\### Input
+### Input
 
 
 
@@ -403,11 +403,11 @@ The input section contains screenshots of the application before generating reco
 
 
 
-!\[Movie selection interface](screenshots/input/input.jpg)
+![Movie selection interface](screenshots/input/input.jpg)
 
 
 
-\### Output
+### Output
 
 
 
@@ -415,7 +415,7 @@ The output section contains screenshots showing the recommended movies generated
 
 
 
-!\[Movie recommendations](screenshots/output/output.jpg)
+![Movie recommendations](screenshots/output/output.jpg)
 
 
 
@@ -423,27 +423,27 @@ The screenshots demonstrate the application's user interface and the movie recom
 
 
 
-\## 🔮 Future Improvements
+## 🔮 Future Improvements
 
 
 
-\- Add language-based movie filtering
+- Add language-based movie filtering
 
-\- Allow users to select the number of recommendations
+- Allow users to select the number of recommendations
 
-\- Improve recommendation explanations
+- Improve recommendation explanations
 
-\- Add genre-based filtering
+- Add genre-based filtering
 
-\- Explore collaborative filtering
+- Explore collaborative filtering
 
-\- Improve personalization based on user preferences
+- Improve personalization based on user preferences
 
-\- Add automated model evaluation and testing
+- Add automated model evaluation and testing
 
 
 
-\## ⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -459,23 +459,23 @@ Movie metadata and posters are provided by TMDB. This project is not affiliated 
 
 
 
-\## 👤 Owner
+## 👤 Owner
 
 
 
-\*\*Biprasish Singha\*\*
+**Biprasish Singha**
 
 
 
-Data Science \& Machine Learning Enthusiast
+Data Science & Machine Learning Enthusiast
 
 
 
-\- LinkedIn: \[Your LinkedIn Profile](https://www.linkedin.com/in/biprasish-singha/)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/biprasish-singha/)
 
-\- GitHub: \[Your GitHub Profile](https://github.com/biprasish-singha)
+- GitHub: [Your GitHub Profile](https://github.com/biprasish-singha)
 
-\- Project: \[TMDB Movie Recommender](https://github.com/biprasish-singha/tmdb-movie-recommender)
+- Project: [TMDB Movie Recommender](https://github.com/biprasish-singha/tmdb-movie-recommender)
 
 
 
